@@ -7,7 +7,7 @@ const Footer = () => {
   };
 
   return (
-    <footer className="container-fluid bg-dark py-3 mt-5">
+    <footer className="container-fluid bg-dark p-5 mt-5">
       <div className="row text-start">
 
         {/* COL 1 – Coordonnées */}
@@ -64,11 +64,6 @@ const Footer = () => {
           <NavLink to="/portfolio" className="text-white text-decoration-none link-inline mb-1">SEO</NavLink>
           <NavLink to="/portfolio" className="text-white text-decoration-none link-inline mb-1">Création d'une API</NavLink>
           <NavLink to="/portfolio" className="text-white text-decoration-none link-inline">Maquette d'un site</NavLink>
-        </div>
-
-        {/* Bas de footer */}
-        <div className="col-12 text-light text-start mt-3 small">
-          © {new Date().getFullYear()} John Doe – Tous droits réservés
         </div>
 
       </div>
