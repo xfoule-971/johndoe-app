@@ -28,7 +28,16 @@ p, span{
     font-size: 2.5em;
   }
 }
+
+/*la bannire des pages : services, portofolio, contact et mentions légales*/
+.banner{
+  background-image: url("../assets/images/banner.jpg");
+  background-position: center;
+  height: 50vh;
+}
+
 /*footer*/
 .underline:hover {
   text-decoration: underline;
+  text-decoration-color: #fff;
 }
