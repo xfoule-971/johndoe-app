@@ -1,13 +1,141 @@
-body {
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght,YTLC@0,6..12,200..1000,491;1,6..12,200..1000,491&display=swap');
+
+*{
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  padding: 0;
+  font-family: "Nunito Sans", sans-serif;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+h1, h2 , h3 , h4, h5, strong{
+  font-weight: 600;
+}
+
+
+p, span{
+  font-weight: 400;
+}
+
+/*page d'accueil*/
+.hero{
+  background-image: url("../assets/images/hero-bg.jpg");
+  background-position: center;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  .hero__title{
+    font-size: 2.5em;
+  }
+}
+
+/*la modal*/
+.johnmodal .modal-content {
+  border-radius: 8px;
+}
+
+.john-avatar {
+  min-width: 260px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.john-avatar img {
+  max-width: 260px;
+}
+
+.john-infos {
+  font-size: 0.95rem;
+}
+
+.john-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.john-row img {
+  width: 20px;
+  height: 20px;
+}
+
+.john-row a {
+  color: #4ea1ff;
+  text-decoration: none;
+}
+
+.john-row a:hover {
+  text-decoration: underline;
+}
+
+.johnmodal hr {
+  border-color: #555;
+  margin: 0.75rem 0;
+}
+
+
+/*la bannire des pages : services, portofolio, contact et mentions légales*/
+.banner{
+  background-image: url("../assets/images/banner.jpg");
+  background-position: center;
+  height: 50vh;
+}
+
+/*footer*/
+.social-icon {
+  transition: filter 0.3s ease; /* animation douce */
+}
+
+.social-icon:hover {
+  filter: brightness(70%); /* assombrit l'icône */
+  cursor: pointer;
+}
+
+.footer-link {
+  text-decoration: none; /* par défaut pas de soulignement */
+  color: #fff;           /* texte blanc */
+}
+
+.footer-link:hover {
+  text-decoration: underline; /* souligné au survol */
+}
+
+@media (max-width: 768px) {
+
+  .johnmodal .modal-dialog {
+    margin: 1rem;
+  }
+
+  .johnmodal .modal-body {
+    flex-direction: column;
+    align-items: center;
+    text-align: left;
+  }
+
+  .john-avatar {
+    min-width: auto;
+    margin-bottom: 1rem;
+  }
+
+  .john-avatar img {
+    max-width: 180px;
+  }
+
+  .john-infos {
+    width: 100%;
+  }
+
+  .john-row {
+    align-items: flex-start;
+  }
+
+  .john-row span,
+  .john-row a {
+    line-height: 1.4;
+  }
+
+  .john-row img {
+    margin-top: 2px;
+  }
 }
