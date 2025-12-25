@@ -25,72 +25,28 @@ const Navigation = () => {
         {/* Menu */}
         <div className="collapse navbar-collapse" id="navbarToggler">
           <ul className="navbar-nav ms-auto mb-2 mb-lg-0 text-uppercase">
-
-            <li className="nav-item">
-              <NavLink
-                to="/"
-                className="nav-link text-light mx-lg-3"
-                style={({ isActive }) => ({
-                  fontWeight: isActive ? "bold" : "normal",
-                  borderBottom: isActive ? "2px solid #fff" : "none",
-                })}
-              >
-                Home
-              </NavLink>
-            </li>
-
-            <li className="nav-item">
-              <NavLink
-                to="/services"
-                className="nav-link text-light mx-lg-3"
-                style={({ isActive }) => ({
-                  fontWeight: isActive ? "bold" : "normal",
-                  borderBottom: isActive ? "2px solid #fff" : "none",
-                })}
-              >
-                Services
-              </NavLink>
-            </li>
-
-            <li className="nav-item">
-              <NavLink
-                to="/portofolio"
-                className="nav-link text-light mx-lg-3"
-                style={({ isActive }) => ({
-                  fontWeight: isActive ? "bold" : "normal",
-                  borderBottom: isActive ? "2px solid #fff" : "none",
-                })}
-              >
-                Portfolio
-              </NavLink>
-            </li>
-
-            <li className="nav-item">
-              <NavLink
-                to="/contact"
-                className="nav-link text-light mx-lg-3"
-                style={({ isActive }) => ({
-                  fontWeight: isActive ? "bold" : "normal",
-                  borderBottom: isActive ? "2px solid #fff" : "none",
-                })}
-              >
-                Contact
-              </NavLink>
-            </li>
-
-            <li className="nav-item">
-              <NavLink
-                to="/mentionslegales"
-                className="nav-link text-light mx-lg-3"
-                style={({ isActive }) => ({
-                  fontWeight: isActive ? "bold" : "normal",
-                  borderBottom: isActive ? "2px solid #fff" : "none",
-                })}
-              >
-                Mentions légales
-              </NavLink>
-            </li>
-
+            {[
+              { to: "/", label: "Home" },
+              { to: "/services", label: "Services" },
+              { to: "/portofolio", label: "Portfolio" },
+              { to: "/contact", label: "Contact" },
+              { to: "/mentionslegales", label: "Mentions légales" },
+            ].map((link) => (
+              <li className="nav-item" key={link.to}>
+                <NavLink
+                  to={link.to}
+                  className="nav-link text-light mx-lg-3"
+                  style={({ isActive }) => ({
+                    fontWeight: isActive ? "bold" : "normal",
+                    textDecoration: isActive ? "underline" : "none",
+                    textDecorationThickness: isActive ? "3px" : "auto", // épaisseur du underline
+                    fontSize: isActive ? "1.1rem" : "1rem",
+                  })}
+                >
+                  {link.label}
+                </NavLink>
+              </li>
+            ))}
           </ul>
         </div>
       </div>
@@ -99,3 +55,4 @@ const Navigation = () => {
 };
 
 export default Navigation;
+

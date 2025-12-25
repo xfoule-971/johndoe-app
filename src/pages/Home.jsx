@@ -1,3 +1,4 @@
+import Johnmodal from "../components/Johnmodal";
 import Skillbar from "../components/Skillbar";
 import Portrait from "../components/Portrait";
 
@@ -14,10 +15,11 @@ const Home = () => {
                         </button>
                     </div>
                 </div>
-        
+
+                <Johnmodal />
             </header>
 
-            <section className="container mb-4 mt-4 shadow-lg rounded my-5">
+            <section className="container mb-5 mt-5 shadow-lg rounded my-5">
                 <div className="row">
                     <Portrait />
                     

@@ -1,77 +1,105 @@
 import { NavLink } from "react-router-dom";
-import { FaGithub, FaXTwitter, FaLinkedin } from "react-icons/fa6";
+
+import Github from "../assets/icons/github-grey.png";
+import Twitter from "../assets/icons/twitter-grey.png";
+import Linkedin from "../assets/icons/linkedin-grey.png";
 
 const Footer = () => {
+
   const handleClick = (e) => {
     e.preventDefault();
   };
 
   return (
-    <footer className="container-fluid bg-dark p-5 mt-5">
-      <div className="row text-start">
+    <footer className="bg-dark py-4">
+      <div className="container-fluid">
+        <div className="row gx-2">
 
-        {/* COL 1 – Coordonnées */}
-        <div className="col-12 col-md-4 text-light mb-2">
-          <h5 className="text-uppercase mb-2">John Doe</h5>
-          <p className="mb-0">40 rue Laure Diebold</p>
-          <p className="mb-0">69009 Lyon, France</p>
-          <p className="mb-0">10 20 30 40 50</p>
-          <p className="mb-1">john.doe@gmail.com</p>
+          {/* COL 1 : Contact */}
+          <div className="col-12 col-md-4 text-light mb-4 mb-md-0">
+            <h5 className="mb-2">John Doe</h5>
+            <p className="mb-0">40 rue Laure Diebold</p>
+            <p className="mb-0">69009 Lyon, France</p>
+            <p className="mb-0">10 20 30 40 50</p>
+            <p className="mb-3">john.doe@gmail.com</p>
 
-          {/* Icônes */}
-          <div className="d-flex justify-content-start gap-4 mt-2">
-            <a
-              href="https://github.com/github-john-doe"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-white fs-4"
-            >
-              <FaGithub />
-            </a>
-            <a
-              href="#"
-              onClick={handleClick}
-              className="text-white fs-4 opacity-75"
-            >
-              <FaXTwitter />
-            </a>
-            <a
-              href="#"
-              onClick={handleClick}
-              className="text-white fs-4 opacity-75"
-            >
-              <FaLinkedin />
-            </a>
+            <div className="d-flex">
+              <a href="https://github.com/github-john-doe" target="_blank" rel="noopener noreferrer">
+                <img src={Github} alt="GitHub" className="social-icon"/>
+              </a>
+              <a
+                href="https://x.com/"
+                onClick={handleClick}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mx-2"
+              >
+                <img src={Twitter} alt="Twitter" className="social-icon"/>
+              </a>
+              <a
+                href="https://www.linkedin.com/"
+                onClick={handleClick}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img src={Linkedin} alt="LinkedIn" className="social-icon"/>
+              </a>
+            </div>
           </div>
-        </div>
 
-        {/* COL 2 – Liens utiles */}
-        <div className="col-12 col-md-4 text-light mb-2 d-flex flex-column">
-          <h5 className="text-uppercase mb-2">Liens utiles</h5>
-          <NavLink to="/" className="text-white text-decoration-none link-inline mb-1">Accueil</NavLink>
-          <NavLink to="/services" className="text-white text-decoration-none link-inline mb-1">Services</NavLink>
-          <NavLink to="/portfolio" className="text-white text-decoration-none link-inline mb-1">Portfolio</NavLink>
-          <NavLink to="/contact" className="text-white text-decoration-none link-inline mb-1">Me contacter</NavLink>
-          <NavLink to="/mentionslegales" className="text-white text-decoration-none link-inline">Mentions légales</NavLink>
-        </div>
+          {/* COL 2 : Liens utiles */}
+          <div className="col-12 col-md-4 text-light mb-4 mb-md-0">
+            <h5 className="mb-2">Liens utiles</h5>
+            <p className="mb-0">
+              <NavLink to="/" className="text-light footer-link">Accueil</NavLink>
+            </p>
+            <p className="mb-0">
+              <NavLink to="/services" className="text-light footer-link">Services</NavLink>
+            </p>
+            <p className="mb-0">
+              <NavLink to="/portofolio" className="text-light footer-link">Portfolio</NavLink>
+            </p>
+            <p className="mb-0">
+              <NavLink to="/contact" className="text-light footer-link">Me contacter</NavLink>
+            </p>
+            <p className="mb-0">
+              <NavLink to="/mentionslegales" className="text-light footer-link">Mentions légales</NavLink>
+            </p>
+          </div>
 
-        {/* COL 3 – Réalisations */}
-        <div className="col-12 col-md-4 text-light mb-2 d-flex flex-column">
-          <h5 className="text-uppercase mb-2">Mes dernières réalisations</h5>
-          <NavLink to="/portfolio" className="text-white text-decoration-none link-inline mb-1">Fresh Food</NavLink>
-          <NavLink to="/portfolio" className="text-white text-decoration-none link-inline mb-1">Restaurant Akira</NavLink>
-          <NavLink to="/portfolio" className="text-white text-decoration-none link-inline mb-1">Espace bien-être</NavLink>
-          <NavLink to="/portfolio" className="text-white text-decoration-none link-inline mb-1">SEO</NavLink>
-          <NavLink to="/portfolio" className="text-white text-decoration-none link-inline mb-1">Création d'une API</NavLink>
-          <NavLink to="/portfolio" className="text-white text-decoration-none link-inline">Maquette d'un site</NavLink>
-        </div>
+          {/* COL 3 : Dernières réalisations */}
+          <div className="col-12 col-md-4 text-light">
+            <h5 className="mb-2">Mes dernières réalisations</h5>
+            <p className="mb-0">
+              <NavLink to="/portofolio" className="text-light footer-link">Fresh Food</NavLink>
+            </p>
+            <p className="mb-0">
+              <NavLink to="/portofolio" className="text-light footer-link">Restaurant Akira</NavLink>
+            </p>
+            <p className="mb-0">
+              <NavLink to="/portofolio" className="text-light footer-link">Espace bien-être</NavLink>
+            </p>
+            <p className="mb-0">
+              <NavLink to="/portofolio" className="text-light footer-link">SEO</NavLink>
+            </p>
+            <p className="mb-0">
+              <NavLink to="/portofolio" className="text-light footer-link">Création d'une API</NavLink>
+            </p>
+            <p className="mb-0">
+              <NavLink to="/portofolio" className="text-light footer-link">Maquette d'un site</NavLink>
+            </p>
+          </div>
 
+        </div>
       </div>
     </footer>
   );
 };
 
 export default Footer;
+
+
+
 
 
 

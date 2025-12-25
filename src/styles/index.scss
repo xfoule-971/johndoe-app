@@ -29,6 +29,52 @@ p, span{
   }
 }
 
+/*la modal*/
+.johnmodal .modal-content {
+  border-radius: 8px;
+}
+
+.john-avatar {
+  min-width: 260px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.john-avatar img {
+  max-width: 260px;
+}
+
+.john-infos {
+  font-size: 0.95rem;
+}
+
+.john-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.john-row img {
+  width: 20px;
+  height: 20px;
+}
+
+.john-row a {
+  color: #4ea1ff;
+  text-decoration: none;
+}
+
+.john-row a:hover {
+  text-decoration: underline;
+}
+
+.johnmodal hr {
+  border-color: #555;
+  margin: 0.75rem 0;
+}
+
+
 /*la bannire des pages : services, portofolio, contact et mentions légales*/
 .banner{
   background-image: url("../assets/images/banner.jpg");
@@ -37,7 +83,59 @@ p, span{
 }
 
 /*footer*/
-.underline:hover {
-  text-decoration: underline;
-  text-decoration-color: #fff;
+.social-icon {
+  transition: filter 0.3s ease; /* animation douce */
+}
+
+.social-icon:hover {
+  filter: brightness(70%); /* assombrit l'icône */
+  cursor: pointer;
+}
+
+.footer-link {
+  text-decoration: none; /* par défaut pas de soulignement */
+  color: #fff;           /* texte blanc */
+}
+
+.footer-link:hover {
+  text-decoration: underline; /* souligné au survol */
+}
+
+@media (max-width: 768px) {
+
+  .johnmodal .modal-dialog {
+    margin: 1rem;
+  }
+
+  .johnmodal .modal-body {
+    flex-direction: column;
+    align-items: center;
+    text-align: left;
+  }
+
+  .john-avatar {
+    min-width: auto;
+    margin-bottom: 1rem;
+  }
+
+  .john-avatar img {
+    max-width: 180px;
+  }
+
+  .john-infos {
+    width: 100%;
+  }
+
+  .john-row {
+    align-items: flex-start;
+  }
+
+  .john-row span,
+  .john-row a {
+    line-height: 1.4;
+  }
+
+  .john-row img {
+    margin-top: 2px;
+  }
 }

@@ -37,7 +37,7 @@ const Services = () => {
         </div>
       </header>
 
-      <section className="container mt-4 mb-4">
+      <section className="container mt-3 mb-5">
         <div className="row g-4 d-flex flex-wrap justify-content-center align-items-stretch">
           {services.map((service, idx) => (
             <div key={idx} className="col-12 col-md-4 d-flex">
